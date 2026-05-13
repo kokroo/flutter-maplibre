@@ -6,7 +6,7 @@ issue_tracker: https://github.com/josxha/flutter-maplibre/issues
 homepage: https://flutter-maplibre.pages.dev
 documentation: https://flutter-maplibre.pages.dev/docs/
 
-platforms: { android: , ios: , macos: , windows: }
+platforms: { android: , ios: , linux: , macos: , windows: }
 
 environment:
   sdk: '>=3.10.0 <4.0.0'
@@ -16,7 +16,7 @@ resolution: workspace
 
 dependencies:
   flutter: { sdk: flutter }
-  flutter_inappwebview: ^6.1.5
+  flutter_inappwebview: ^6.2.0-beta.3
   geobase: ^1.5.0
   maplibre_platform_interface: ^0.3.5
 
@@ -38,5 +38,8 @@ flutter:
         dartPluginClass: MapLibrePlugin
         dartFileName: 'src/maplibre_plugin.dart'
       windows:
+        dartPluginClass: MapLibrePlugin
+        dartFileName: 'src/maplibre_plugin.dart'
+      linux:
         dartPluginClass: MapLibrePlugin
         dartFileName: 'src/maplibre_plugin.dart'
